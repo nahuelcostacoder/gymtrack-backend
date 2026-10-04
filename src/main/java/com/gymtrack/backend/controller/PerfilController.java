@@ -76,6 +76,6 @@ public class PerfilController {
 
         return ResponseEntity.ok(perfilService.eliminarFotoPerfil(usuarioDetails.getId()));
     }
-    
+
 
 }
