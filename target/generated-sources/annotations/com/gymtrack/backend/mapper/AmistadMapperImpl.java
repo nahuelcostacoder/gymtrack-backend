@@ -8,8 +8,8 @@ import org.springframework.stereotype.Component;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2026-10-03T22:09:01-0300",
-    comments = "version: 1.6.3, compiler: javac, environment: Java 21.0.12.1 (Microsoft)"
+    date = "2026-12-26T16:50:02-0300",
+    comments = "version: 1.6.3, compiler: javac, environment: Java 21.0.12 (Microsoft)"
 )
 @Component
 public class AmistadMapperImpl implements AmistadMapper {

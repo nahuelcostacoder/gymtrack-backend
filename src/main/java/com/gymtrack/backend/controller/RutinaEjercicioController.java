@@ -22,6 +22,7 @@ public class RutinaEjercicioController {
 
     private final RutinaEjercicioService rutinaEjercicioService;
 
+
     @GetMapping("/{rutinaId}/ejercicios")
     public ResponseEntity<List<RutinaEjercicioDTO>> listar(@PathVariable Long rutinaId){
 
